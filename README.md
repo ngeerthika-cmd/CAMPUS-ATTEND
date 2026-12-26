@@ -159,10 +159,8 @@ The production files are generated in the `dist` directory.
 
 ## 🌐 Live Demo
 
-**Live Website:** Add your Render deployment URL after successful deployment.
+**Open Website:**https://campus-attend.onrender.com
 
-**GitHub Repository:**  
-https://github.com/ngeerthika-cmd/CAMPUS-ATTEND
 
 ## 🔮 Future Enhancements
 
