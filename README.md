@@ -94,7 +94,7 @@ Install the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/ngeerthika-cmd/CAMPUS-ATTEND.git
+git clone https://campus-attend.onrender.com
 ```
 
 ### Step 2: Open the Project Folder
