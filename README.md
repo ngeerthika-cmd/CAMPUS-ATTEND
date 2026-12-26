@@ -6,17 +6,19 @@ Campus Attend is a web-based attendance management system developed to simplify 
 
 ## 📌 Table of Contents
 
-- About the Project
-- Objectives
-- Features
-- Technologies Used
-- Project Structure
-- Installation and Setup
-- Running the Application
-- Mobile Access
-- Future Enhancements
-- Author
-- License
+- [About the Project](#-about-the-project)
+- [Objectives](#-objectives)
+- [Features](#-features)
+- [Technologies Used](#-technologies-used)
+- [Project Structure](#-project-structure)
+- [Installation and Setup](#-installation-and-setup)
+- [Running the Application](#-running-the-application)
+- [Mobile Access](#-mobile-access)
+- [Build for Production](#-build-for-production)
+- [Future Enhancements](#-future-enhancements)
+- [Applications](#-applications)
+- [Developed By](#-developed-by)
+- [License](#-license)
 
 ## 🎯 About the Project
 
@@ -119,11 +121,7 @@ npm run dev
 
 Open the local URL displayed in the terminal.
 
-```text
-https://campus-attend.onrender.com
-```
-
-The actual port may differ depending on the Vite configuration.
+[https://campus-attend.onrender.com](https://campus-attend.onrender.com)
 
 ## 📱 Mobile Access
 
@@ -189,4 +187,4 @@ This project is developed for educational purposes. Add an open-source license i
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star on GitHub.
+⭐ If you find this project useful, consider giving the repository a star.
