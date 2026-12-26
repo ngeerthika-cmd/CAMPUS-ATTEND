@@ -120,7 +120,7 @@ npm run dev
 Open the local URL displayed in the terminal.
 
 ```text
-http://localhost:3000
+https://campus-attend.onrender.com
 ```
 
 The actual port may differ depending on the Vite configuration.
@@ -156,11 +156,6 @@ npm run preview
 ```
 
 The production files are generated in the `dist` directory.
-
-## 🌐 Live Demo
-
-**Open Website:**https://campus-attend.onrender.com
-
 
 ## 🔮 Future Enhancements
 
